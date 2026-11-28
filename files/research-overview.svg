@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 444" width="1000" height="444" font-family="Georgia, serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b0b7c6"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="444" fill="#ffffff"/>
+
+  <!-- gutter row labels -->
+  <text x="88" y="200" text-anchor="end" font-size="12" fill="#203060">model-level</text>
+  <text x="88" y="216" text-anchor="end" font-size="10" fill="#a0a6b4">2020 – 2024</text>
+  <text x="88" y="298" text-anchor="end" font-size="12" fill="#cd7b62">agent-level</text>
+  <text x="88" y="314" text-anchor="end" font-size="10" fill="#a0a6b4">2025 – 2026</text>
+
+  <!-- ============ COLUMN 1 ============ -->
+  <g transform="translate(100,16)">
+    <rect width="270" height="302" rx="6" fill="#fafbfc" stroke="#dfe3ea"/>
+    <text x="20" y="34" font-size="10" fill="#8a91a3" letter-spacing="1.4">DEPLOY &amp; HARDEN</text>
+    <text x="20" y="60" font-size="16" fill="#203060" font-weight="bold">Building Robustness</text>
+    <text x="20" y="79" font-size="16" fill="#203060" font-weight="bold">Against Degradation</text>
+    <text x="20" y="102" font-size="11" fill="#6f7687" font-style="italic">How can models and agents withstand</text>
+    <text x="20" y="117" font-size="11" fill="#6f7687" font-style="italic">adversarial stress by design?</text>
+    <line x1="20" y1="134" x2="250" y2="134" stroke="#e6e9ef"/>
+    <text x="20" y="162" font-size="13" fill="#527bbd">GAIRAT</text>
+    <text x="20" y="184" font-size="13" fill="#527bbd">ATCL</text>
+    <text x="20" y="206" font-size="13" fill="#527bbd">SFAT</text>
+    <line x1="20" y1="250" x2="250" y2="250" stroke="#e6e9ef"/>
+    <text x="20" y="282" font-size="13" fill="#cd7b62" font-weight="bold">AgentHijack</text>
+  </g>
+
+  <!-- ============ COLUMN 2 ============ -->
+  <g transform="translate(410,16)">
+    <rect width="270" height="302" rx="6" fill="#fafbfc" stroke="#dfe3ea"/>
+    <text x="20" y="34" font-size="10" fill="#8a91a3" letter-spacing="1.4">OPERATE UNDER SHIFT</text>
+    <text x="20" y="60" font-size="16" fill="#203060" font-weight="bold">Diagnosing Failure</text>
+    <text x="20" y="79" font-size="16" fill="#203060" font-weight="bold">and Drift</text>
+    <text x="20" y="102" font-size="11" fill="#6f7687" font-style="italic">When has a system moved beyond what</text>
+    <text x="20" y="117" font-size="11" fill="#6f7687" font-style="italic">it was trained for, and can it tell in time?</text>
+    <line x1="20" y1="134" x2="250" y2="134" stroke="#e6e9ef"/>
+    <text x="20" y="162" font-size="13" fill="#527bbd">CoVer</text>
+    <text x="20" y="184" font-size="13" fill="#527bbd">NoRa</text>
+    <text x="20" y="206" font-size="13" fill="#527bbd">Unleashing Mask</text>
+    <line x1="20" y1="250" x2="250" y2="250" stroke="#e6e9ef"/>
+    <text x="20" y="282" font-size="13" fill="#cd7b62" font-weight="bold">AgentForesight</text>
+  </g>
+
+  <!-- ============ COLUMN 3 ============ -->
+  <g transform="translate(720,16)">
+    <rect width="270" height="302" rx="6" fill="#fafbfc" stroke="#dfe3ea"/>
+    <text x="20" y="34" font-size="10" fill="#8a91a3" letter-spacing="1.4">RETAIN, ERASE &amp; EXPOSE</text>
+    <text x="20" y="60" font-size="16" fill="#203060" font-weight="bold">Governing What</text>
+    <text x="20" y="79" font-size="16" fill="#203060" font-weight="bold">Models Retain</text>
+    <text x="20" y="102" font-size="11" fill="#6f7687" font-style="italic">What should a system retain, erase, and</text>
+    <text x="20" y="117" font-size="11" fill="#6f7687" font-style="italic">expose, and can an auditor verify it?</text>
+    <line x1="20" y1="134" x2="250" y2="134" stroke="#e6e9ef"/>
+    <text x="20" y="162" font-size="13" fill="#527bbd">TARF</text>
+    <text x="20" y="184" font-size="13" fill="#527bbd">CRU</text>
+    <text x="20" y="206" font-size="13" fill="#527bbd">DeepInception</text>
+    <text x="20" y="228" font-size="13" fill="#527bbd">Copyright Detective</text>
+    <line x1="20" y1="250" x2="250" y2="250" stroke="#e6e9ef"/>
+    <text x="20" y="282" font-size="13" fill="#cd7b62" font-weight="bold">AgentTriMem</text>
+  </g>
+
+  <!-- phase arrows -->
+  <line x1="378" y1="80" x2="402" y2="80" stroke="#b0b7c6" stroke-width="1.6" marker-end="url(#ar)"/>
+  <line x1="688" y1="80" x2="712" y2="80" stroke="#b0b7c6" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <!-- return loop -->
+  <path d="M 985 322 C 985 372, 958 384, 898 384 L 207 384 C 132 384, 105 372, 105 326"
+        fill="none" stroke="#b0b7c6" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="296" y="370" width="408" height="28" fill="#ffffff"/>
+  <text x="500" y="388" text-anchor="middle" font-size="12.5" fill="#203060">
+    <tspan font-style="italic">the system keeps learning, adapting, and accumulating memory</tspan>
+  </text>
+  <text x="500" y="424" text-anchor="middle" font-size="14" fill="#203060" font-weight="bold" letter-spacing="0.6">lifecycle reliability of evolving AI systems</text>
+</svg>

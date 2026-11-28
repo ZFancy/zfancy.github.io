@@ -125,10 +125,10 @@
     advised by Prof. <a href="http://bhanml.github.io/" target=&ldquo;blank&rdquo;>Bo Han</a>, and co-supervised by Prof. <a href="https://www.comp.hkbu.edu.hk/~xujl/" target=&ldquo;blank&rdquo;>Jianliang Xu</a>. I was a visiting student researcher at <a href="http://www.ml.cmu.edu/">CMU MLD</a>, fortunately working with <a href="https://www.cs.cmu.edu/~pradeepr/">Prof. Pradeep Ravikumar</a>, and I was a research intern at <a href="https://www.riken.jp/en/research/labs/aip/">RIKEN AIP</a>, fortunately working with <a href="https://niug1984.github.io/">Dr. Gang Niu</a> and <a href="https://www.ms.k.u-tokyo.ac.jp/sugi/">Prof. Masashi Sugiyama</a>. Before that, I received my B.Eng. degree in Computer Science and Technology <a href="https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%A1%80%E5%AD%A6%E7%A7%91%E6%8B%94%E5%B0%96%E5%AD%A6%E7%94%9F%E5%9F%B9%E5%85%BB%E8%AF%95%E9%AA%8C%E8%AE%A1%E5%88%92" target="_blank">(Top-notch Student Program)</a> from <a href="http://www.scu.edu.cn/" target="_blank">Sichuan University</a> in 2021.
     </p>
 
-    <p>
+    <!-- <p>
         My research focuses on the reliability and controllability of evolving AI systems, with an emphasis on how they learn, retain, and use information. Building on foundations in robust and reliable machine learning, I develop methods to selectively control learned information, evaluate what these controls accomplish, and understand how continued learning and interaction change system reliability. My long-term goal is to enable AI systems that remain useful and reliable while respecting safety and constraints on information use throughout their operational lifetime.
         At UT Austin, I work with several junior researchers and students on agent reliability and evaluation. If this agenda interests you, feel free to get in touch.
-    </p>
+    </p> -->
 
 <h2>Recent News</h2>
 <ul class="content">
@@ -216,6 +216,104 @@
         [2023.06] Honored to receive Research Excellence Award @ HKBU COMP.
     </li>
 </ul>
+
+<style>
+#research-additions section { margin-top:1.5rem; }
+#research-additions h3 { margin:0; padding:0; line-height:1.22; }
+#research-additions p { line-height:1.42; }
+#research-additions .question { display:grid; grid-template-columns:11.8rem 1fr; gap:1.4rem; padding:.78rem 0; }
+#research-additions .question + .question { border-top:1px solid #ddd; }
+#research-additions .question p { margin:0; }
+#research-additions .stage { color:#44516b; font-style:italic; }
+#layout-content #research-additions .question h3 { margin:0 0 .2rem; }
+#research-additions details { margin-top:.3rem; font-size:.94rem; }
+#research-additions summary { color:#203060; cursor:pointer; width:fit-content; }
+#research-additions details ul { margin:.55rem 0 .2rem; padding-left:1.2rem; }
+#research-additions details li { margin-bottom:.35rem; }
+#research-additions details li span { color:#565961; }
+#research-additions .gallery { container-type:inline-size; display:grid; grid-template-columns:1.95fr 1.333fr 1.866fr; gap:1rem; margin-top:1rem; }
+#research-additions .case { display:flex; flex-direction:column; min-width:0; }
+#research-additions .art { display:flex; position:relative; align-items:center; justify-content:center; height:calc((100cqi - 2rem) / 5.149); box-sizing:border-box; }
+#research-additions .art:hover { border:0; }
+#research-additions .art img { width:100%; height:100%; object-fit:contain; }
+#research-additions .cover { background:linear-gradient(95deg,#fbf9f2e6,#f4f5fd20),url('files/atlanta.avif') center/cover; flex-direction:column; align-items:flex-start; padding:1rem; color:#20273e; }
+#research-additions .cover small { font-size:.83rem; }
+#research-additions .cover b { font-weight:normal; font-size:clamp(1.65rem,3.6vw,2.5rem); line-height:1; margin:.45rem 0; }
+#research-additions .cover i { font-size:.85rem; }
+#research-additions .play { position:absolute; border-radius:50%; background:#203060eb; color:white; font:16px/2.2rem Arial,sans-serif; width:2.2rem; text-align:center; text-indent:2px; }
+#research-additions .context { font-style:italic; color:#50545c; margin:.55rem 0 .22rem; font-size:.9rem; }
+#research-additions .caption { margin:.35rem 0 .55rem; }
+#research-additions .links { margin-top:auto; display:flex; flex-wrap:wrap; gap:.6rem; font-size:.94rem; }
+#research-additions a:focus-visible,#research-additions summary:focus-visible { outline:2px solid #203060; outline-offset:3px; }
+@container (max-width:650px){#research-additions .case .art{height:auto;aspect-ratio:16/9; width:100%;}}
+@media(max-width:760px){
+#research-additions .gallery{grid-template-columns:1fr;}
+#research-additions .case{display:grid;grid-template-columns:40% 1fr;column-gap:1rem;align-content:start;}
+#research-additions .art{grid-row:span 4;align-self:start;height:auto;aspect-ratio:4/3;}
+#research-additions .cover{min-height:100px;}
+#research-additions .case .context{margin-top:0;}
+#research-additions .question{grid-template-columns:1fr;gap:.2rem;}
+}
+
+
+#research-tree .agenda-tree {border:1px solid #bbc5d4;margin-top:.9rem;}
+#research-tree .agenda-root {padding:1rem 1.2rem .95rem;background:#eef2f7;border-bottom:1px solid #bbc5d4;}
+#layout-content #research-tree .agenda-root h3 {margin:0 0 .3rem;padding:0;font-size:1.0rem;color:#203060;}
+#research-tree .agenda-root p {font-size:0.9rem;margin:0;max-width:77ch;}
+#research-tree .agenda-branches {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+#research-tree .agenda-branch {display:flex;flex-direction:column;align-items:start;padding:1rem 1.15rem;}
+#research-tree .agenda-branch + article {border-left:1px solid #d3d9e2;}
+#research-tree .agenda-branch h4 {color:#203060;margin:0 0 .55rem;font-size:0.9rem;line-height:1.2;text-wrap:balance;}
+#research-tree .agenda-branch p {margin:0 0 .55rem;}
+#research-tree .branch-question {font-style:italic;}
+#research-tree .agenda-branch details {margin-top:auto;max-width:100%;}
+@media(max-width:760px){
+ #research-tree .agenda-branches {display:block;}
+ #research-tree .agenda-branch + article {border-left:0;border-top:1px solid #d3d9e2;}
+}
+
+#research-tree .agenda-root p + p { margin-top:.34rem; }
+#research-additions .gallery {grid-template-columns: .9fr 1.1fr; gap:1rem 1.4rem;}
+#research-additions .gallery .case:first-child {grid-row:span 2;}
+#research-additions .gallery .cover {flex:1; min-height:170px; height:auto; }
+#research-additions .gallery .case:not(:first-child) {display:grid;grid-template-columns:40% 1fr;column-gap:1rem; align-content:start;}
+#research-additions .case:not(:first-child) .art {grid-row:span 4; height:auto; align-self:start; aspect-ratio:auto;}
+#research-additions .case:not(:first-child) .art img {height:auto;}
+#research-additions .case:not(:first-child) .context {margin-top:0;}
+#research-additions .case:last-child {border-top:1px solid #d3d9e2; padding-top:1rem; align-self:end;}
+@media(max-width:760px){
+#research-additions .gallery {grid-template-columns:1fr;}
+#research-additions .gallery .case:first-child {grid-row:auto;display:flex;}
+#research-additions .gallery .case:first-child .cover {width:100%; aspect-ratio:2.3; min-height:0;}
+#research-additions .gallery .case:first-child .context {margin-top:.55rem;}
+}
+</style>
+<div id="research-additions"><section id="research-tree"><h2>Research Overview</h2>
+<p>My research focuses on the reliability and controllability of evolving AI systems, with an emphasis on how they learn, retain, and use information. Building on foundations in robust and reliable machine learning, I develop methods to selectively control learned information, evaluate what these controls accomplish, and understand how continued learning and interaction change system reliability. My long-term goal is to enable AI systems that remain useful and reliable while respecting safety and constraints on information use throughout their operational lifetime.</p>
+<div class="agenda-tree">
+<div class="agenda-root"><h3>Lifetime reliability of AI systems</h3>
+<p><i>Under what conditions do learned capabilities remain reliable across distribution shifts, targeted model updates, and sustained interaction with a changing environment?</i></p></div>
+<div class="agenda-branches"><article class="agenda-branch"><h4>Robust learning and unknown modeling</h4><p class="branch-question">How can a model learn from imperfect data and recognize the limits of what it has learned?</p><p>Training offers only a partial view of the world. Trust in a learned capability depends on knowing which patterns will hold under new conditions and where the evidence runs out.</p><details><summary>Selected work (2)</summary><ul><li><a href="https://arxiv.org/abs/2106.04928">Reliable Adversarial Distillation with Unreliable Teachers</a> <span>· ICLR 2022</span></li><li><a href="https://arxiv.org/abs/2310.13923">Diversified Outlier Exposure for Out-of-Distribution Detection via Informative Extrapolation</a> <span>· NeurIPS 2023</span></li></ul></details></article>
+<article class="agenda-branch"><h4>Selective control of learned knowledge</h4><p class="branch-question">What should an update change, and what should survive it?</p><p>Useful and unwanted behaviors can draw on the same knowledge. The challenge is to give people meaningful control over what a system learns or forgets while preserving the capabilities they depend on.</p><details><summary>Selected work (2)</summary><ul><li><a href="https://openreview.net/forum?id=Xpj0yeMhpz">Decoupling the Class Label and the Target Concept in Machine Unlearning</a> <span>· ICLR 2026</span></li><li><a href="https://openreview.net/pdf?id=9jv7jEqDNB">On the Fragility of Latent Knowledge</a> <span>· Layer-wise unlearning study · NeurIPS 2026</span></li></ul></details></article>
+<article class="agenda-branch"><h4>Agent reliability under sustained interaction</h4><p class="branch-question">What keeps an agent dependable from one interaction to the next?</p><p>Each interaction shapes the context for the next decision. An agent must carry useful experience forward while remaining responsive to changes in its goals and environment.</p><details><summary>Selected work (3)</summary><ul><li><a href="https://github.com/tmlr-group/AgentHijack">AgentHijack</a> <span>· Robustness to changes in the environment · ICML 2026</span></li><li><a href="https://zbox1005.github.io/agent-foresight/">AgentForesight</a> <span>· Failure prediction during execution · NeurIPS 2026</span></li><li><a href="https://arxiv.org/abs/2605.26302">Your Agents Are Aging Too</a> <span>· Reliability across sessions · NeurIPS 2026</span></li></ul></details></article>
+</div></div></section><section><h2>AI Ethics in Practice</h2>
+<p>Research on what AI systems remember and how they behave has consequences for the people whose work they judge or reuse. Across scholarly publishing, privacy, and copyright, I ask what those people can reasonably expect and who is accountable to them.</p>
+<div class="gallery">
+<article class="case"><a class="art cover" href="https://ai-native-academia.github.io/"><small>NeurIPS 2026 Workshop</small><b>AI-Native<br>Academia</b><i>Atlanta · December 12</i></a>
+<p class="context">Scholarly publishing · Lead-organizer</p><h3>Rethinking peer review</h3>
+<p class="caption">AI is changing how scholarly work is written and judged. Our workshop asks how authors, reviewers, and conferences should share responsibility for those judgments.</p>
+<div class="links"><a href="https://ai-native-academia.github.io/#schedule">[Workshop program]</a></div></article>
+<article class="case"><a class="art" href="files/georgetown.png"><img src="files/georgetown.png" alt="Illustration of Jianing Zhu’s Georgetown talk about data collection and the right to be forgotten"></a>
+<p class="context">Privacy policy · Georgetown Law</p><h3>Unlearning Is Not Forgetting</h3>
+<p class="caption">What can a promise of deletion mean once a model has learned from someone’s data? My Georgetown talk connects unlearning to consent and data collection.</p>
+<div class="links"><a href="https://www.law.georgetown.edu/privacy-technology-center/education/life-after-data-the-conference-on-de-datafication/life-after-data-program/">[Talk abstract]</a><a href="files/georgetown.png">[Full image]</a></div></article>
+<article class="case"><a class="art" href="https://youtu.be/z9Lh4kNDHiM" aria-label="Watch the Copyright Detective demo"><img src="files/detective-editorial.jpg" alt="Copyright Detective. A detective silhouette and a magnifying glass over a highlighted passage."></a>
+<p class="context">Copyright auditing · ACL 2026 demo</p><h3>Copyright Detective</h3>
+<p class="caption">How can creators examine possible reuse of their work? Our demo places generated text beside the source so readers can inspect the overlap.</p>
+<div class="links"><a href="https://youtu.be/z9Lh4kNDHiM">[Watch demo]</a><a href="https://copyright-detective.streamlit.app">[Try it]</a></div></article>
+</div></section></div>
+
+
 
 <!-- <h2>Remarkable Projects</h2>
 (Click the images for more details)
